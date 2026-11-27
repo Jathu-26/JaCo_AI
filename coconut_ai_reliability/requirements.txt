@@ -1,0 +1,15 @@
+streamlit>=1.49,<2
+torch>=2.3,<3
+torchvision>=0.18,<1
+numpy>=1.26,<3
+pandas>=2.2,<3
+scipy>=1.13,<2
+scikit-learn>=1.5,<2
+opencv-python-headless>=4.10,<5
+Pillow>=10,<12
+matplotlib>=3.9,<4
+plotly>=5.24,<7
+PyYAML>=6,<7
+grad-cam>=1.5,<2
+pytest>=8,<10
+openpyxl>=3.1,<4
